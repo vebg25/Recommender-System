@@ -1,3 +1,5 @@
+import numpy as np
+
 def novelty_at_k(
     all_recommendations,
     item_novelty,
