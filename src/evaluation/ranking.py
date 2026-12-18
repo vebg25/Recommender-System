@@ -1,3 +1,5 @@
+import numpy as np
+
 def top_k_items(
     scores,
     seen_items,
