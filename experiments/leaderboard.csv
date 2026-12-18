@@ -1,0 +1,2 @@
+Precision@10,Recall@10,HitRate@10,NDCG@10,MAP@10,MRR@10,Coverage@10,Novelty@10,EvaluatedUsers
+0.00094,0.00942,0.00942,0.00467,0.00324,0.00324,0.98335,6.55142,637
