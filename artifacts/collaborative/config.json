@@ -1,0 +1,8 @@
+{
+    "similarity": "jaccard",
+    "n_neighbors": 5,
+    "shrinkage": 5.0,
+    "n_users": 943,
+    "n_items": 1682,
+    "protocol": "per_user_full_catalog"
+}
