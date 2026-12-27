@@ -1,0 +1,9 @@
+{
+    "genre_weight": 0.0,
+    "hybrid_alpha": 0.30000000000000004,
+    "n_users": 943,
+    "n_items": 1682,
+    "feature_dim": 3932,
+    "profile_weighting": "uniform_positive",
+    "protocol": "per_user_full_catalog"
+}
