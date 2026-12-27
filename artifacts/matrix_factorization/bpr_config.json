@@ -1,0 +1,10 @@
+{
+    "n_users": 943,
+    "n_items": 1682,
+    "factors": 64,
+    "learning_rate": 0.003,
+    "regularization": 0.0001,
+    "epochs": 30,
+    "sampler": "Hard",
+    "seed": 42
+}

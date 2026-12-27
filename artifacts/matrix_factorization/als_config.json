@@ -1,0 +1,9 @@
+{
+    "factors": 32,
+    "alpha": 1.0,
+    "regularization": 10.0,
+    "iterations": 25,
+    "seed": 42,
+    "confidence_formula": "1 + alpha * strength",
+    "feedback": "binary_positive"
+}
