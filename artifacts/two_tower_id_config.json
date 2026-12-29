@@ -1,0 +1,11 @@
+{
+    "embedding_dim": 64,
+    "hidden_dim": 128,
+    "output_dim": 64,
+    "temperature": 0.5,
+    "batch_size": 128,
+    "strategy": "multi_positive",
+    "learning_rate": 0.001,
+    "epochs": 20,
+    "seed": 42
+}

@@ -1,0 +1,23 @@
+{
+    "model_name": "Two-Tower Dimension Selected",
+    "model_class": "AdvancedTwoTower",
+    "n_users": 943,
+    "n_items": 1682,
+    "n_genders": 3,
+    "n_occupations": 22,
+    "id_dim": 32,
+    "hidden_dim": 128,
+    "output_dim": 32,
+    "temperature": 0.5,
+    "id_dropout": 0.4,
+    "use_demographics": true,
+    "use_history": true,
+    "use_item_metadata": true,
+    "learn_temperature": false,
+    "indexed_items": 1355,
+    "max_history": 50,
+    "similarity": "inner_product",
+    "normalized": true,
+    "candidate_policy": "positive_train_items",
+    "seed": 42
+}
