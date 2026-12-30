@@ -1,0 +1,19 @@
+{
+    "seed": 42,
+    "dimension": 128,
+    "k": 10,
+    "dataset_sizes": [
+        100000
+    ],
+    "distributions": [
+        "clustered",
+        "random"
+    ],
+    "faiss_version": "1.16.1",
+    "numpy_version": "2.5.5",
+    "python_version": "3.15.2 (main, Oct 25 2026, 16:57:51) [Clang 21.0.0 (clang-2100.3.34.2)]",
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "cpu_count": 10,
+    "faiss_threads": 4,
+    "system_ram_gib": 16.0
+}

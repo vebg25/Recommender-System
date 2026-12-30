@@ -1,0 +1,34 @@
+{
+    "embedding_dimension": 32,
+    "indexed_items": 1355,
+    "metric": "inner_product",
+    "normalized": true,
+    "candidate_policy": "positive_train_items",
+    "id_type": "internal_item_id",
+    "source_model": "Two-Tower Dimension Selected",
+    "source_directory": "artifacts/two_tower_final",
+    "flat_index": "flat_ip.index",
+    "ivf_index": "ivf_flat.index",
+    "nlist": 32,
+    "nprobe": 8,
+    "faiss_version": "1.16.1",
+    "seed": 42,
+    "hnsw": {
+        "filename": "hnsw.index",
+        "M": 8,
+        "efConstruction": 200,
+        "efSearch": 32
+    },
+    "pq": {
+        "filename": "pq.index",
+        "m": 16,
+        "nbits": 4
+    },
+    "ivfpq": {
+        "filename": "ivfpq.index",
+        "nlist": 32,
+        "nprobe": 8,
+        "m": 8,
+        "nbits": 3
+    }
+}
